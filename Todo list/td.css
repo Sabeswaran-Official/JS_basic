@@ -1,0 +1,33 @@
+body{
+    font-family: sans-serif;
+    background-color:white;
+    display: flex;
+    justify-content: center;
+    margin-top: 20vh;
+}
+.container{
+    text-align: center;
+    width: 50vh;
+    min-height: 30vh;
+    background-color: rgb(196, 221, 242);
+    border-radius: 10px;
+    border-color: rgba(21, 20, 20, 0.692);
+    border-style:solid; 
+}
+ul{
+    list-style: none;
+    padding: 0;
+
+}
+li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 5px 50px; padding: 5px;
+    background: #f8fafa; border-radius: 5px;
+}
+.completed{
+    text-decoration: line-through;
+    color: gray;
+}
+

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eligibility checker</title>
+</head>
+<body>
+    <label style="font-weight: bolder;font-size: larger;">Eligibility :</label><br>
+    <form action="">
+        <label ><input id="highschool" type="radio" value="HighSchool" onclick="uncheckRadio(this)">HighSchool</label><br>
+        <label ><input id="ug" type="radio" value="UG" onclick="uncheckRadio(this)">UG</label><br>
+        <label ><input id="pg" type="radio" value="PG" onclick="uncheckRadio(this)">PG</label><br>
+        <label ><input id="doctorate" type="radio" value="Doctorate" onclick="uncheckRadio(this)">Doctorate</label><br>
+    </form>
+    <button onclick="result()" style="margin: 10px;">To check eligibility</button>
+    <p id="result" style="margin-top: 20px;margin-left: 40px;"></p>
+    <script src="eli.js"></script>
+</body>
+</html>
